@@ -3,7 +3,7 @@
   (function(){
     var CFG = {
       sample: true,
-      endpoint: '',
+      endpoint: 'https://script.google.com/macros/s/AKfycby_UiFWGk15sWmtBjaWv6FhbgSNLAx7GiD9r2HA63Q00ezwCiwZ0PSm2tlHsjN6fHcw/exec',
       wa: '919557878068',
       gst: 18,
       validDays: 30,
@@ -364,8 +364,8 @@
         try {
           fetch(CFG.endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({
             ref: ref, date: d.toISOString(), phone: c.phone, email: c.email, name: c.name, business: c.biz, city: c.city, logoVersions: last.T.decal ? last.T.versions : 0,
-            items: last.items.map(function(it){ var L = lineOf(it); return { name: it.name, size: it.size, qty: it.qty, colour: it.colour, logo: it.logo, estEach: L.each, estTotal: L.total }; }),
-            estSubtotal: last.T.sub, estSetup: last.T.setup, estTotal: last.T.total, lead: last.T.lead, text: quoteText(last)
+            items: last.items.map(function(it){ return { name: it.name, size: it.size, qty: it.qty, colour: it.colour, logo: it.logo }; }),
+            lead: last.T.lead, text: quoteText(last)
           }) }).catch(function(){});
         } catch(_){}
       }
