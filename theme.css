@@ -63,6 +63,9 @@ html[data-theme="dark"] .tws [style*="color: rgb(91, 104, 102)"],
 html[data-theme="dark"] .tws [style*="color: rgb(107, 119, 117)"],
 html[data-theme="dark"] .tws [style*="color: rgb(124, 138, 136)"]{color:var(--ink-soft) !important;}
 
+/* Client logos: all white on the dark background */
+html[data-theme="dark"] .clients-grid img{filter:brightness(0) invert(1);opacity:.9;}
+
 /* ---------- Theme switch ---------- */
 .th-switch{display:inline-flex;align-items:center;gap:10px;padding:0;border:0;background:none;color:var(--ink-soft);
   font:600 .8rem 'Mulish',sans-serif;cursor:pointer;min-height:44px;}
