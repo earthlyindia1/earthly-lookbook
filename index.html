@@ -19148,7 +19148,7 @@ overlay.addEventListener('click', function(e){
         kona: { vid: 'img/kona.mp4', caps: { 2: [ { t: 'Decal', top: '18px' }, { t: 'Engraved', top: 'calc(50.4% + 18px)' } ] } },
         cacao: { vid: 'img/cacao.mp4', append: ['src:img/cacao-grid.webp'] },
         sohra: { list: ['src:img/sohra-1.webp', 'src:img/sohra-2.webp'] },
-        twinhue: { vid: 'img/twinhue.mp4', drop: [1], append: ['src:img/twinhue-latte.webp'] },
+        twinhue: { vid: 'img/twinhue.mp4', drop: [1], append: ['src:img/twinhue-latte.webp', 'src:img/twinhue-blocks.webp', 'src:img/twinhue-tray.webp', 'src:img/twinhue-barista.webp'] },
         classicbowl: { prepend: ['src:img/bowl-classic-1.webp'], append: ['src:img/classic-granola.webp'] },
         flat: { prepend: ['src:img/flat-cover.webp'], append: ['src:img/flat-sorso.webp', 'src:img/flat-og.webp'] },
         cpasta: { prepend: ['src:img/cpasta-salad.webp'] },
@@ -19158,6 +19158,7 @@ overlay.addEventListener('click', function(e){
         dipbowl: { drop: [2], append: ['src:img/dip-brown.webp'] },
         lpasta: { prepend: ['src:img/luna-2.webp'], append: ['src:img/luna-3.webp', 'src:img/luna-1.webp'], noExtras: true },
         longplatter: { append: ['src:img/longplatter-sushi-wide.webp'] },
+        iceberg: { append: ['src:img/iceberg-pb.webp', 'src:img/iceberg-indewild.webp'] },
         terracup: { prepend: ['src:img/terra-1.webp', 'src:img/terra-read.webp', 'src:img/terra-close.webp'] },
         dune: { replace: { 1: 'src:img/dune-2.webp' }, append: ['src:img/dune-eng.webp', 'src:img/dune-twotone.webp', 'src:img/dune-top.webp'] },
         ebb: { list: ['src:img/ebb-2.webp', 'src:img/ebb-1.webp', 'src:img/ebb-eng4.webp', 'src:img/ebb-logo.webp'], marks: { 1: { x: 0.434, y: 0.572, label: '200 ml', sub: 'dw180', item: 'ebb' } } },
@@ -19682,7 +19683,8 @@ overlay.addEventListener('click', function(e){
       { name: 'Nava',     src: 'img/home-pastwork.webp', logo: 'Nava' },
       { name: 'Sorso',    src: 'img/tw-plates-2.webp',   logo: 'Sorso', spots: [ { x: 0.30, y: 0.69, route: 'rimmed', label: 'Rimmed Plate' }, { x: 0.88, y: 0.61, route: 'reef', label: 'Reef Cup' } ] },
       { name: 'GreySoul', src: 'img/pw-greysoul.webp',   logo: 'Greysoul Coffee Roasters', spots: [ { x: 0.57, y: 0.21, label: 'Embossed logo' } ] },
-      { name: 'Caarabi',  imgId: 'i71',                 logo: 'Caarabi Coffee Roasters' }
+      { name: 'Caarabi',  imgId: 'i71',                 logo: 'Caarabi Coffee Roasters' },
+      { name: 'Indewild', src: 'img/pw-indewild.webp', logo: '', spots: [ { x: 0.37, y: 0.68, route: 'iceberg', label: 'Iceberg' } ] }
     ];
     BRANDS.forEach(function(b, i){
       var s = document.createElement('div'); s.className = 'pws-slide';
